@@ -1,4 +1,5 @@
-# 🎬 AI Movie Explorer
+# 🎬 [AI Movie Explorer][app-link]
+[app-link]: https://ai-movie-explorer.vercel.app/
 
 A full-stack movie discovery application built with **React, TypeScript, and the TanStack ecosystem**, featuring an AI-powered assistant using **Google Gemini and the Model Context Protocol (MCP)**.
 
